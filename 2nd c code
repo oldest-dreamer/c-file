@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+// Declaration: returns an int, takes two int arguments (price and count)
+int calculateBill(int price, int count) {
+    return price * count; // Multiplies them and sends the total back
+}
+
+int main() {
+    int finalBill;
+    
+    // We pass 5 (price) and 3 (juices bought) as arguments
+    finalBill = calculateBill(5, 3); 
+    
+    printf("Your total bill is $%d\n", finalBill);
+    return 0;
+}
